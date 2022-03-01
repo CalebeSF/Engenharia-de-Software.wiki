@@ -18,10 +18,10 @@
 ### Recursos que a equipe dispõe para este desenvolvimento (Lucca)
 * 
 
-### Principais critérios de qualidade para o produto ()
+### Principais critérios de qualidade para o produto (Nicolas)
 * 
 
-### Riscos ()
+### Riscos (Nicolas)
 * 
 
 # Resumo da Demanda de Desenvolvimento
