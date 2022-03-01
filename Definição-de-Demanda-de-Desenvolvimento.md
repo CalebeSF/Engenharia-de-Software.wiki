@@ -30,4 +30,4 @@ Dev C/C++, compiladores online, entre outros; Repositórios online e acesso a co
 * Os principais riscos para o desenvolvimento de um software são: o não alcance das metas passadas pelo cliente, e a criação de cronogramas e orçamentos que não são correspondentes ao tamanho da empresa
 
 # Resumo da Demanda de Desenvolvimento
-![demanda resumo](https://lh3.googleusercontent.com/pw/AM-JKLVdiGr2i3q7yWvHGL1h4y-LWdAq0uLrf7PO91bqwKh6tw6liMdB4to8Oq4Z4WdnWZFYZ4NOO2KpluXxbwt3vRCAbd9Rf-0iwwEcYdfPS6uqjHL6W8oY1QUcbYTL0G0q7aFEfan1xwBJJJ1p6k36MSkz=w1280-h927-no?authuser=0)
+![demanda resumo](https://lh3.googleusercontent.com/pw/AM-JKLVDSEm745bKIG1vJtCFU9nM5E34S50ME_LZ7bPCbIgqBfAa4SKtZ9c-JJ8ilQaQHyt7FHlrauUjQCmOkrhNsADuhuvSpPwCTSisq9ABvM7sJD1L-9ngDKBJCgopRHg0SPFGm4QyZ4pz-YMpQGViyRWA=w1280-h927-no?authuser=0)
