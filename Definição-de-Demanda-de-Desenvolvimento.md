@@ -1,7 +1,7 @@
 <h1>Definição de demanda de desenvolvimento</h1>
 
 ### Oportunidade percebida (Calebe) 
-* 
+* Em meio a esse segmento percebemos que quase nenhum software nessa área é bom o bastante para os clientes, queremos aperfeiçoar 
 
 ### A razão para esta demanda (Mateus)
 * 
