@@ -9,7 +9,7 @@
 ## Descrição do produto de software que será produzido (Lucca)
 * 
 
-## Identificação dos clientes, usuários e demais envolvidos/impactados com o produto (Calebe)
+## Identificação dos clientes, usuários e demais envolvidos/impactados com o produto
 * Pessoas que gostem/necessitem de equipamentos tecnológicos.
 
 ## Principais etapas necessárias para construir este produto
