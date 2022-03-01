@@ -26,7 +26,7 @@
 * Os pricipais critérios para ter produto de qualidade são: custo, qualidade, prazo de entrega e confiabilidade na hora da troca
 
 ## Riscos (Nicolas)
-* 
+* Os principais riscos para o desenvolvimento de um software são: o não alcance das metas passadas pelo cliente, e a criação de cronogramas e orçamentos que não são correspondentes ao tamanho da empresa
 
 # Resumo da Demanda de Desenvolvimento
 ![demanda resumo](https://lh3.googleusercontent.com/pw/AM-JKLVdiGr2i3q7yWvHGL1h4y-LWdAq0uLrf7PO91bqwKh6tw6liMdB4to8Oq4Z4WdnWZFYZ4NOO2KpluXxbwt3vRCAbd9Rf-0iwwEcYdfPS6uqjHL6W8oY1QUcbYTL0G0q7aFEfan1xwBJJJ1p6k36MSkz=w1280-h927-no?authuser=0)
