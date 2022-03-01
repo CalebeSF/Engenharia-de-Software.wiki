@@ -22,10 +22,10 @@
 ## Recursos que a equipe dispõe para este desenvolvimento (Lucca)
 * 
 
-## Principais critérios de qualidade para o produto (Nicolas)
-* Os pricipais critérios para ter produto de qualidade são: custo, qualidade, prazo de entrega e confiabilidade na hora da troca
+## Principais critérios de qualidade para o produto
+* Os principais critérios para ter produto de qualidade são: custo, qualidade, prazo de entrega e confiabilidade na hora da troca
 
-## Riscos (Nicolas)
+## Riscos 
 * Os principais riscos para o desenvolvimento de um software são: o não alcance das metas passadas pelo cliente, e a criação de cronogramas e orçamentos que não são correspondentes ao tamanho da empresa
 
 # Resumo da Demanda de Desenvolvimento
