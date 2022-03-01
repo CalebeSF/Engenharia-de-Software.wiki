@@ -1,6 +1,6 @@
 <h1>Definição de demanda de desenvolvimento</h1>
 
-### Oportunidade percebida (Calebe) 
+### Oportunidade percebida
 * Em meio a esse segmento, percebemos que quase nenhum software é bom o bastante para os clientes. Assim, queremos aproveitar essa oportunidade e aperfeiçoar a relação entre cliente e servidor, para que estes se sintam atraídos pela loja. 
 
 ### A razão para esta demanda (Mateus)
