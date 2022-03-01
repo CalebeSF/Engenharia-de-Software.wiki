@@ -3,7 +3,7 @@
 ### Oportunidade percebida (Calebe) 
 * 
 
-### A razão para esta demanda ()
+### A razão para esta demanda (Mateus)
 * 
 
 ### Descrição do produto de software que será produzido (Lucca)
@@ -12,7 +12,7 @@
 ### Identificação dos clientes, usuários e demais envolvidos/impactados com o produto (Calebe)
 * 
 
-### Principais etapas necessárias para construir este produto ()
+### Principais etapas necessárias para construir este produto (Mateus)
 * 
 
 ### Recursos que a equipe dispõe para este desenvolvimento (Lucca)
