@@ -6,7 +6,7 @@
 ## A razão para esta demanda 
 * Nossa equipe notou que recentemente há uma falta de softwares eficazes relacionado ao mercado de produtos tecnológicos, portanto pensamos em criar o nosso próprio software que irá revolucionar o mercado. 
 
-## Descrição do produto de software que será produzido (Lucca)
+## Descrição do produto de software que será produzido 
 * O produto de software que será produzido consiste em um sistema comercial, no ramo de tecnologia, para o comércio de produtos eletrônicos. Sendo voltado para o comércio online, o software se baseia em um sistema comercial de procura pelo produto, efetuação da compra (pagamento) e recebimento do pedido.
 
 ## Identificação dos clientes, usuários e demais envolvidos/impactados com o produto
@@ -19,7 +19,7 @@
 * Lançamento da primeira versão do software para o público.
 * Após um tempo de uso e vendo o feedback dos clientes de nosso site, colocamos o software em manutenção para aprimorar e corrigir bugs relatados. 
 
-## Recursos que a equipe dispõe para este desenvolvimento (Lucca)
+## Recursos que a equipe dispõe para este desenvolvimento 
 * Para o desenvolvimento do software especificado, a equipe possui acesso a recursos de comunicação para/com o público alvo, como mídias sociais; Ferramentas de modelagem, para construção de um modelo de software, como o UML; Ambientes para desenvolvimento e construção de código, como VSCode, 
 Dev C/C++, compiladores online, entre outros; Repositórios online e acesso a conteúdo sobre o tema.
 
