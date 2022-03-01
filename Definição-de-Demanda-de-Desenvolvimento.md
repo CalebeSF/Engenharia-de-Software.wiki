@@ -10,7 +10,7 @@
 * 
 
 ### Identificação dos clientes, usuários e demais envolvidos/impactados com o produto (Calebe)
-* 
+* Pessoas que gostem/necessitem de equipamentos tecnológicos.
 
 ### Principais etapas necessárias para construir este produto (Mateus)
 * 
