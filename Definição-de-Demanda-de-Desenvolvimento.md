@@ -23,7 +23,7 @@
 * 
 
 ## Principais critérios de qualidade para o produto (Nicolas)
-* 
+* Os pricipais critérios para ter produto de qualidade são: custo, qualidade, prazo de entraga e confiabilidade na hora da troca
 
 ## Riscos (Nicolas)
 * 
