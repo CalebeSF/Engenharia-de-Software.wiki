@@ -1,6 +1,10 @@
 # Lista Sucinta dos Requisitos (Individuais).
 ## Calebe Ferreira
-### 
+### Compra
+
+### Verificação de pedidos
+
+### Pesquisa
 
 ## Lucca Dias
 ### Compra
