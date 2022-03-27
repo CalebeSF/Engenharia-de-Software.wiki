@@ -32,6 +32,15 @@
  
 
 ## Mateus de Pasqualli
+### Compra
 
+### Verificação de pedidos
+
+### Pesquisa
 
 ## Nicolas Pinsdorf
+### Compra
+
+### Verificação de pedidos
+
+### Pesquisa
