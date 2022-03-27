@@ -34,9 +34,13 @@
 ## **Mateus de Pasquali**
 ### Compra
 1 - O usuário após escolher o produto que irá adquirir deve selecionar o método adequado que queira realizar o pagamento | RF
+
 2 -  Após selecionado o método de pagamento, será mostrado todos os detalhes da compra do usuário | RF
+
 3 -  Depois de o usuário ter verificado se todos os dados estão corretos ele será dirigido para a sessão de escolha de entrega e opções de frete | RNF
+
 4 - Verificado o frete, verificado o método de pagamento e os dados do produto, uma notificação de segurança sobre a compra é enviada ao usuário | RF
+
 5 - Por fim no email cadastrado do usuário será enviado todo esse processo detalhado sobre a compra | RF 
 
 ### Verificação de pedidos
