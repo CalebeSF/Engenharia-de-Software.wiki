@@ -44,6 +44,18 @@
 5 - Por fim no email cadastrado do usuário será enviado todo esse processo detalhado sobre a compra | RF 
 
 ### Verificação de pedidos
+1 - O usuário possui dentro de nosso site, em sua área onde mostra seus dados e seus pedidos, tanto atuais quanto anteriores. | RF 
+
+2 -  Em todos os seus pedidos, ele terá a visibilidade total sobre os dados de seus pedidos. | RF 
+
+3 -  Em caso de alteração a um pedido, ele terá opções de entrar com nosso suporte técnico. | RNF
+
+4 - Em caso positivo para alterar um produto, um e-mail de notificação será emitido ao cliente. | RF 
+
+5 - Em caso caso de cancelamento de um pedido, o cliente terá o período antes do pagamento ou da entrega para realizar o cancelamento. | RF 
+
+6 - No caso do produto já ter sido entregue com defeito, erro com o produto que foi entregue foi errado ou insatisfação com o produto comprado, o cliente terá um prazo de 2 semanas para solicitar a devolução do produto e pedir correção por um novo. | RF
+
 
 ### Pesquisa
 
