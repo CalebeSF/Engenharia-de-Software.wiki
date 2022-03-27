@@ -1,4 +1,4 @@
-**# Lista Sucinta dos Requisitos (Individuais).**
+# **Lista Sucinta dos Requisitos (Individuais)**
 ## Calebe Ferreira
 ### Compra
 
