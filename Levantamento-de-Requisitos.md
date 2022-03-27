@@ -12,7 +12,7 @@
 
 ### Verificação de pedidos
 
-1. O usuário pode visualizar todos os pedidos ralizados no sistema, tanto já finalizados quanto em andamento - RF
+1. O usuário pode visualizar todos os pedidos realizados no sistema, tanto já finalizados quanto em andamento - RF
 2. Deve aparecer nos pedidos os detalhes da compra, assim como informações da entrega - RF
 3. O usuário pode filtrar os pedidos realizados - RF
 4. Notificações sobre alterações nos pedidos devem ser exibidas ao usuário - RF
