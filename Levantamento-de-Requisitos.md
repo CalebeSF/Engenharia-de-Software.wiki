@@ -10,7 +10,6 @@
 3. O usuário deve passar por uma verificação de segurança para realizar a compra - RNF  
 4. O usuário pode escolher local de retirada ou entrega do produto - RF
 
-
 ### Verificação de pedidos
 
 1. O usuário pode visualizar todos os pedidos ralizados no sistema, tanto já finalizados quanto em andamento - RF
@@ -20,7 +19,6 @@
 5. O usuário pode, em uma situação onde o produto não saiu para entrega, realizar a mudança de endereço de entrega - RF
 6. O usuário deve ser capaz de cancelar pedido antes da entrega - RF
 7. Após a entrega, o usuário pode solicitar a devolução do produto, ou entrar em contato com a empresa para tal - RF
-
 
 ### Pesquisa
 
