@@ -1,12 +1,12 @@
 # **Lista Sucinta dos Requisitos (Individuais)**
-## Calebe Ferreira
+## **Calebe Ferreira**
 ### Compra
 
 ### Verificação de pedidos
 
 ### Pesquisa
 
-## Lucca Dias
+## **Lucca Dias**
 ### Compra
 
 1. O usuário deve poder visualizar e escolher o método de pagamento - RF 
@@ -31,14 +31,14 @@
 3. O retorno da busca deve ser o mais rápido possível - RNF
  
 
-## Mateus de Pasqualli
+## **Mateus de Pasquali**
 ### Compra
 
 ### Verificação de pedidos
 
 ### Pesquisa
 
-## Nicolas Pinsdorf
+## **Nicolas Pinsdorf**
 ### Compra
 
 ### Verificação de pedidos
