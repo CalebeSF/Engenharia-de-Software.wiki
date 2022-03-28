@@ -11,10 +11,10 @@ Compra
 Número do requisito | Descrição | Classificação | Dependências | Esforço | Relevância | Risco
 :-------- | :----- | :------ | :------ | :------ | :------ | :------
 3C32 | O usuário pode visualizar o resumo do pedido. | RF | 1 | Baixo | Alta | Baixo |
-02 | k | l | m | n | o | p |
-03 | c | d | e | f | g | h |
-04 | k | l | m | n | o | p |
-05 | c | d | e | f | g | h |
+02 | O usuário pode visualizar e escolher o método de pagamento. | RF | Nenhuma | Baixo | Alto | Baixo |
+03 | O usuário deve passar por uma verificação de segurança para realizar a compra (feita em python). | RNF | 2 | Médio | Alto | Médio |
+04 | O usuário deve poder visualizar se há alguma taxa adicional sobre o produto. | RF | Nenhuma | Baixo | Alto | Baixo |
+05 | O usuário receberá um e-mail com todos os dados e detalhes de sua compra. | RNF | 2 | Alto | Alto | Baixo |
 06 | k | l | m | n | o | p |
 3C32 | c | d | e | f | g | h |
 02 | k | l | m | n | o | p |
