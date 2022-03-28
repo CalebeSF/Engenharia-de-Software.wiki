@@ -1,6 +1,10 @@
 # **Lista Sucinta dos Requisitos (Individuais)**
 ## **Calebe Ferreira**
 ### Compra
+1. O usuário pode visualizar o resumo do pedido. - RF
+2. O usuário pode escolher o método de pagamento. - RF
+3. O usuário pode escolher o sistema de envio do produto. - RF
+4. O usuário tem que passar por um processo de verificação de duas etapas para finalizar a compra. - RNF
 
 ### Verificação de pedidos
 
