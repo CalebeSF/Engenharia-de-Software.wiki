@@ -1,6 +1,11 @@
 # **Lista Requisitos Priorizados**
 ### Lista principal de Requisitos 
-
+Compra
+1. O usuário pode visualizar o resumo do pedido. - RF
+2. O usuário pode visualizar e escolher o método de pagamento. - RF
+3. O usuário deve passar por uma verificação de segurança para realizar a compra (feita em python). - RNF
+4. O usuário deve poder visualizar se há alguma taxa adicional sobre o produto. - RF
+5. O usuário receberá um e-mail com todos os dados e detalhes de sua compra. - RNF
 
 ## Compra
 Número do requisito | Descrição | Classificação | Dependências | Esforço | Relevância | Risco
