@@ -35,9 +35,6 @@ Número do requisito | Descrição | Classificação | Dependências | Esforço 
 13 | O software deve retornar a busca, não ultrapassando mais do que 1 segundo. | RNF | 1 | Alto | Alto | Alto |
 
 
-## Verificação
-## Pesquisa
-
 # **Lista Sucinta dos Requisitos (Individuais)**
 ## **Calebe Ferreira**
 ### Compra
