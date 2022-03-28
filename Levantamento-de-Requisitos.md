@@ -8,6 +8,8 @@ Número do requisito | Descrição | Classificação | Dependências | Esforço 
 04 | k | l | m | n | o | p |
 05 | c | d | e | f | g | h |
 06 | k | l | m | n | o | p |
+## Verificação
+## Pesquisa
 
 # **Lista Sucinta dos Requisitos (Individuais)**
 ## **Calebe Ferreira**
