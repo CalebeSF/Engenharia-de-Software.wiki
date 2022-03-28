@@ -13,13 +13,13 @@
 1. O usuário tem acesso a visualização de todos os pedidos já realizados. - RF
 2. O usuário pode cancelar o pedido se esse ainda não foi enviado. - RF
 3. O cliente deve receber notificações caso haja alterações sobre o pedido - RNF
-4. O usuário pode solicitar a devolução do produto até 7 dias após seu recebimento. - RNF
+4. O usuário pode solicitar a devolução do produto até 7 dias após seu recebimento. - RF
 
 ### Pesquisa
 1. As pesquisas devem fornecer opções de produtos parecidos com seus interesses. - RNF 
 2. O usuário deve ter a opção de filtrar pelo seus interesses, preços, cores entre outros. - RF
 3. Quando o usuário inserir sua busca, deve retornar produtos parecidos  com o que ele escreveu. -RNF
-4. O retorno da busca não deve demorar mais do que 1 segundo. 
+4. O retorno da busca não deve demorar mais do que 1 segundo. - RNF
 
 ## **Lucca Dias**
 ### Compra
