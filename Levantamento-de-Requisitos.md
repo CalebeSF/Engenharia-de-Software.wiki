@@ -10,12 +10,25 @@ Compra
 ## Compra
 Número do requisito | Descrição | Classificação | Dependências | Esforço | Relevância | Risco
 :-------- | :----- | :------ | :------ | :------ | :------ | :------
+3C32 | O usuário pode visualizar o resumo do pedido. | RF | 1 | Baixo | Alta | Baixo |
+02 | k | l | m | n | o | p |
+03 | c | d | e | f | g | h |
+04 | k | l | m | n | o | p |
+05 | c | d | e | f | g | h |
+06 | k | l | m | n | o | p |
 3C32 | c | d | e | f | g | h |
 02 | k | l | m | n | o | p |
 03 | c | d | e | f | g | h |
 04 | k | l | m | n | o | p |
 05 | c | d | e | f | g | h |
 06 | k | l | m | n | o | p |
+3C32 | c | d | e | f | g | h |
+02 | k | l | m | n | o | p |
+03 | c | d | e | f | g | h |
+04 | k | l | m | n | o | p |
+05 | c | d | e | f | g | h |
+06 | k | l | m | n | o | p |
+
 ## Verificação
 ## Pesquisa
 
