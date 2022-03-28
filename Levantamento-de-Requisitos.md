@@ -70,11 +70,13 @@
 
 
 ### Pesquisa
-1.Na barra e setor de pesquisa, terá como o usuário filtrar pelo o que ele procura, ou caso ele queira, terá uma aba onde terão todos os filtros de produtos e setores. | RF 
+1. Na barra e setor de pesquisa, terá como o usuário filtrar pelo o que ele procura, ou caso ele queira, terá uma aba onde terão todos os filtros de 
+   produtos e setores. | RF 
 
-2.Em caso dele usar a opção de filtro pela barra de pesquisa de acordo com o que ele procura, a ferramenta de pesquisa deve priorizar aquilo que seja mais próximo do que ele digite e filtre. | RNF 
+2. Em caso dele usar a opção de filtro pela barra de pesquisa de acordo com o que ele procura, a ferramenta de pesquisa deve priorizar aquilo que seja 
+   mais próximo do que ele digite e filtre. | RNF 
 
-3.Em caso de ele usar a opção de filtros por setores e produtos, a ferramenta de busca deve priorizar o que for selecionado pelo usuário. | RNF 
+3. Em caso de ele usar a opção de filtros por setores e produtos, a ferramenta de busca deve priorizar o que for selecionado pelo usuário. | RNF 
 
 
 ## **Nicolas Pinsdorf**
