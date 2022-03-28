@@ -7,7 +7,9 @@
 4. O usuário tem que passar por um processo de verificação de duas etapas para finalizar a compra. - RNF
 
 ### Verificação de pedidos
-1. O usuário tem acesso a visualização de todos os pedidos já realizado. - RF
+1. O usuário tem acesso a visualização de todos os pedidos já realizados. - RF
+2. O usuário pode cancelar o pedido se esse ainda não foi enviado. - RF
+
 
 ### Pesquisa
 
