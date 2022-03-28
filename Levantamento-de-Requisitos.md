@@ -13,6 +13,10 @@
 4. O usuário pode solicitar a devolução do produto até 7 dias após seu recebimento. - RF
 
 ### Pesquisa
+1. As pesquisas devem fornecer opções de produtos parecidos com seus interesses. - RNF 
+2. O usuário deve ter a opção de filtrar pelo seus interesses, preços, cores entre outros. - RF
+3. Quando o usuário inserir sua busca, deve retornar produtos parecidos  com o que ele escreveu. -RNF
+4. O retorno da busca não deve demorar mais do que 1 segundo. 
 
 ## **Lucca Dias**
 ### Compra
