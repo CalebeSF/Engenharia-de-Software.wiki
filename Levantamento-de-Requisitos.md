@@ -1,18 +1,18 @@
 # **Lista Requisitos Priorizados**
 ### Lista principal de Requisitos (Conjunto)
-Compra
+### Compra
 1. O usuário pode visualizar o resumo do pedido. - RF
 2. O usuário pode visualizar e escolher o método de pagamento. - RF
 3. O usuário deve passar por uma verificação de segurança para realizar a compra (feita em python). - RNF
 4. O usuário deve poder visualizar se há alguma taxa adicional sobre o produto. - RF
 5. O usuário receberá um e-mail com todos os dados e detalhes de sua compra. - RNF
-Verificação
+### Verificação
 1. O usuário deve ter acesso a visualização de todos os pedidos já realizados. RF
 2. O usuário pode cancelar o pedido se esse ainda não foi enviado. - RF
 3. O software deve exibir notificações caso haja alterações no pedido. - RNF
 4. O software deve permitir o usuário visualizar os dados do pedido - RNF
 5. O usuário deve ser capaz de solicitar a devolução do produto em uma determinada quantidade de dias. - RF
-Pesquisa
+### Pesquisa
 1. O software deve fornecer opções de produtos parecidos com o interesse do usuário - RFN
 2. O usuário deve ter a opção de poder filtrar pelo seus interesses, preços, marcas, entre outros - RF
 3. O retorno da busca não deve demorar mais do que 1 segundo. - RF
