@@ -20,14 +20,10 @@ Número do requisito | Descrição | Classificação | Dependências | Esforço 
 08 | O software deve exibir notificações caso haja alterações no pedido. | RNF | 2 | Médio | Alto | Médio |
 09 | O software deve permitir o usuário visualizar os dados do pedido | RNF | 2 | Médio | Alto | Baixo |
 10 | O usuário deve ser capaz de solicitar a devolução do produto em uma determinada quantidade de dias. | RF | 2 | Alto | Alto | Médio |
-11 | c | d | e | f | g | h |
-12 | k | l | m | n | o | p |
-13 | c | d | e | f | g | h |
-14 | k | l | m | n | o | p |
-03 | c | d | e | f | g | h |
-04 | k | l | m | n | o | p |
-05 | c | d | e | f | g | h |
-06 | k | l | m | n | o | p |
+11 | O software deve fornecer opções de produtos parecidos com o interesse do usuário | RNF | 1 | Alto | Alto | Baixo |
+12 | O usuário deve ter a opção de poder filtrar pelo seus interesses, preços, marcas, entre outros. | RF | Nenhuma | Médio | Alto | Baixo |
+13 | O software deve retornar a busca, não ultrapassando mais do que 1 segundo. | RNF | 1 | Alto | Alto | Alto |
+
 
 ## Verificação
 ## Pesquisa
