@@ -1,5 +1,5 @@
 # **Lista Sucinta dos Requisitos (Individuais)**
-# **Calebe Ferreira**
+## **Calebe Ferreira**
 ### Compra
 1. O usuário pode visualizar o resumo do pedido. - RF
 2. O usuário pode escolher o método de pagamento. - RF
