@@ -9,6 +9,7 @@
 ### Verificação de pedidos
 1. O usuário tem acesso a visualização de todos os pedidos já realizados. - RF
 2. O usuário pode cancelar o pedido se esse ainda não foi enviado. - RF
+3. O cliente deve receber notificações caso haja alterações sobre o pedido - RNF
 
 
 ### Pesquisa
