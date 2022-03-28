@@ -93,7 +93,7 @@
 1. O usuário deve filtrar os pedidos realizados
 2. O usuário deve poder cancelar o pedido 
 3. O usuário deve receber e-mail/notificações sobre alterações na entrega
-4.Na aba de pedidos no site o usuário deve visualizar dados do pedido
+4. Na aba de pedidos no site o usuário deve visualizar dados do pedido
 
 ### Pesquisa
 1. O usuário deve poder filtrar os produtos do site 
