@@ -3,3 +3,4 @@
 
 
 # Diagrama de Sequência
+![Cadastro](https://lh3.googleusercontent.com/pw/AM-JKLWPfrNyJ2bqkaxHE4Vf85p2YLHQdxqR5RTeD1i9egBvYQQpX9iyYY0rfFwpVtmjSE1M7gXHdePHy9mvqKQfi_LlDfXObh7B1lVimqcIeRuu_yglc9qqqe7OiXeLL8J4YcxI-HfKVKB8QDCuTLNQ6tRS=w1070-h554-no?authuser=0)
