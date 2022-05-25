@@ -10,7 +10,10 @@
 
 # Especificação de Caso de Uso
 ![especificacao_tela1](https://user-images.githubusercontent.com/79479170/170319244-dd6a6d98-b76c-4097-8c2d-71411b4ae837.png)
+
 ![especificacao_tela2](https://user-images.githubusercontent.com/79479170/170319254-8a7f38ad-5108-4cd3-b13b-c60d50bba4ed.png)
+
 ![especificacao_tela3](https://user-images.githubusercontent.com/79479170/170319260-c85fa730-8ade-4bd6-a89e-07daf4be3223.png)
+
 ![especificacao_tela4](https://user-images.githubusercontent.com/79479170/170319271-03f1db3d-f6f9-4f41-84f6-96b706ade4b8.png)
 ![tela4_parte2](https://user-images.githubusercontent.com/79479170/170319279-7391b47e-54d9-41e4-9594-67214639d426.png)
